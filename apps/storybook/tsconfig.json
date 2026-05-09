@@ -6,13 +6,11 @@
 		"paths": {
 			"@/*": ["../web/*"],
 			"@repo/ui-components": ["../../packages/ui/components/src/index.ts"],
-			"@repo/ui-components/*": ["../../packages/ui/components/src/*"]
+			"@repo/ui-components/*": ["../../packages/ui/components/src/*"],
+			"@repo/ui-library": ["../../packages/ui/library/src/index.ts"],
+			"@repo/ui-library/*": ["../../packages/ui/library/src/*"]
 		}
 	},
-	"include": [
-		".storybook/**/*",
-		"src/**/*",
-		"../web/**/*.stories.*",
-		"../../packages/ui/**/*.stories.*"
-	]
+	"include": [".storybook/**/*", "src"],
+	"exclude": ["**/.private/**"]
 }

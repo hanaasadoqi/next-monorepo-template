@@ -1,8 +1,4 @@
 @import "tailwindcss";
 @import "@repo/tailwind-config";
 
-@source "../../../../packages/ui/src";
-
-.docs-story {
-	@apply bg-background text-foreground;
-}
+@source "../../../../packages/ui/components/src";

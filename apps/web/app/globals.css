@@ -1,4 +1,26 @@
 @import "tailwindcss";
 @import "@repo/tailwind-config";
 
-@source "../../../packages/ui/src";
+@source "../../../packages";
+
+@layer base {
+	* {
+		@apply border-border outline-ring/50;
+	}
+
+	body {
+		@apply bg-background text-foreground;
+		font-family: var(--font-sans);
+	}
+}
+
+body {
+	font-feature-settings:
+		"rlig" 1,
+		"calt" 1;
+}
+
+@theme inline {
+	--font-sans: var(--font-geist-sans);
+	--font-mono: var(--font-geist-mono);
+}
